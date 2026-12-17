@@ -231,3 +231,8 @@ html[dir="rtl"] .brand-name .en { direction: ltr; }
 
 /* GCC map */
 .gcc-map { display: block; width: 100%; height: auto; max-width: 560px; margin: 0 auto; }
+
+/* Hero map and single-column coverage */
+.hero-map { margin-top: 56px; max-width: 760px; }
+.hero-map .gcc-map { display: block; width: 100%; height: auto; max-width: none; margin: 0; }
+.coverage-single { grid-template-columns: 1fr; }
