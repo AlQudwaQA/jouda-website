@@ -106,7 +106,7 @@ p { margin: 0 0 1em; }
   background: radial-gradient(120% 90% at 70% 35%, #13305A 0%, #0B1F3A 60%, #081829 100%);
   border-bottom: 1px solid var(--line);
 }
-.hero-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 56px; align-items: center; }
+.hero-grid { display: grid; grid-template-columns: 1fr 1.35fr; gap: 40px; align-items: center; }
 .hero h1 { color: var(--navy); }
 .lead { font-size: 1.12rem; color: var(--muted); max-width: 580px; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; margin-top: 28px; }
