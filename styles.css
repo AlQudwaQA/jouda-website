@@ -103,8 +103,7 @@ p { margin: 0 0 1em; }
 /* Hero */
 .hero {
   padding: 96px 0 88px;
-  background:
-    linear-gradient(180deg, #FFFFFF 0%, #F3F6F9 100%);
+  background: radial-gradient(120% 90% at 70% 35%, #13305A 0%, #0B1F3A 60%, #081829 100%);
   border-bottom: 1px solid var(--line);
 }
 .hero-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 56px; align-items: center; }
@@ -242,3 +241,13 @@ html[dir="rtl"] .brand-name .en { direction: ltr; }
 @media (max-width: 600px) { .hero-card { grid-template-columns: 1fr; } .hero-card .stat { border-inline-end: 0; border-bottom: 1px solid var(--line); } }
 .coverage-single { grid-template-columns: 1fr; }
 
+
+/* Hero on the navy sea background */
+.hero h1 { color: #FFFFFF; }
+.hero .eyebrow { color: #A9C3DD; }
+.hero .lead { color: #C9D6E6; }
+.hero .btn-primary { background: #FFFFFF; color: var(--navy); }
+.hero .btn-primary:hover { background: var(--steel-light); color: var(--navy); }
+.hero .btn-ghost { border-color: #FFFFFF; color: #FFFFFF; }
+.hero .btn-ghost:hover { background: #FFFFFF; color: var(--navy); }
+.hero-map { box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35); border: 1px solid rgba(169, 195, 221, 0.25); }
