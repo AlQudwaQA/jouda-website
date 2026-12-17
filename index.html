@@ -53,16 +53,18 @@
         <div class="stat"><span class="stat-value">1</span><span class="stat-label" data-en="Point of contact per shipment" data-ar="جهة اتصال واحدة لكل شحنة">Point of contact per shipment</span></div>
       </div>
     </div>
-    <div class="container hero-map">
-      <svg viewBox="900 165 470 360" role="img" aria-label="Map of the six GCC countries we serve" class="gcc-map"><style>
+    <div class="hero-map">
+      <svg viewBox="740 150 790 370" role="img" aria-label="Map of the six GCC countries we serve" class="gcc-map"><style>
 .gcc-map text{font-family:"Inter","Barlow Condensed",Arial,sans-serif;font-weight:600}
 .gcc-map .grat{fill:none;stroke:#ffffff;stroke-opacity:.06;stroke-width:.7}
 .gcc-map .side{fill:#5E6F86}
 .gcc-map .top{fill:#D5DEE9}
 .gcc-map .edge{fill:none;stroke:#7A8CA3;stroke-width:.6;stroke-opacity:.8}
 .gcc-map .road-casing path{fill:none;stroke:#A9C3DD;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
-.gcc-map .road path{fill:none;stroke:#0B1F3A;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.gcc-map .sea-route path{fill:none;stroke:#FFFFFF;stroke-width:1.8;stroke-dasharray:7 6;stroke-linecap:round}
+.gcc-map .road path{fill:none;stroke:#FFFFFF;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:12 10;animation:gccflow 1.4s linear infinite}
+@keyframes gccflow{to{stroke-dashoffset:-44}}
+@media (prefers-reduced-motion:reduce){.gcc-map .road path,.gcc-map .sea-route path{animation:none}}
+.gcc-map .sea-route path{fill:none;stroke:#FFFFFF;stroke-width:1.8;stroke-dasharray:7 6;stroke-linecap:round;animation:gccflow 2.4s linear infinite}
 .gcc-map .port-dot circle{fill:#FFFFFF;stroke:#0c2530;stroke-width:1.5}
 .gcc-map .place text{font-size:17px;fill:#FFFFFF}
 .gcc-map .place.land text{fill:#0B1F3A;font-size:19px}
@@ -70,7 +72,7 @@
 .gcc-map .place circle{fill:#FFFFFF}
 .gcc-map .sea{fill:#A9C3DD;font-size:14px;font-weight:500;letter-spacing:.04em}
 .gcc-map .hit{fill:none}
-</style><defs><radialGradient id="gccSea" cx="62%" cy="38%" r="80%"><stop offset="0" stop-color="#13305A"/><stop offset="1" stop-color="#0B1F3A"/></radialGradient></defs><rect x="900" y="165" width="470" height="360" rx="14" fill="url(#gccSea)"/>
+</style><defs><radialGradient id="gccSea" cx="62%" cy="38%" r="80%"><stop offset="0" stop-color="#13305A"/><stop offset="1" stop-color="#0B1F3A"/></radialGradient></defs><rect x="740" y="150" width="790" height="370" fill="url(#gccSea)"/>
 <defs>
   <radialGradient id="seaGrad" cx="62%" cy="38%" r="80%"><stop offset="0" stop-color="#13305A"/><stop offset="1" stop-color="#0B1F3A"/></radialGradient>
   <filter id="relief" filterUnits="userSpaceOnUse" x="0" y="0" width="1400" height="579" color-interpolation-filters="sRGB">
