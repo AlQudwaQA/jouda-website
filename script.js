@@ -1,3 +1,11 @@
+// WhatsApp: replace the number below with the company's WhatsApp number,
+// in international format with no + or spaces (e.g. 97412345678 for Qatar).
+const WHATSAPP_NUMBER = '97400000000';
+const whatsappMessage = encodeURIComponent('Hello, I would like to ask about your land transport services.');
+const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${whatsappMessage}`;
+document.getElementById('whatsappFloat').href = whatsappLink;
+document.getElementById('whatsappContact').href = whatsappLink;
+
 // Year in footer
 document.getElementById('year').textContent = new Date().getFullYear();
 

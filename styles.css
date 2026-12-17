@@ -64,7 +64,7 @@ p { margin: 0 0 1em; }
 }
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 76px; }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--navy); }
-.brand img { width: 54px; height: auto; }
+.brand img { width: 120px; height: auto; }
 .brand-name { display: flex; flex-direction: column; line-height: 1.1; }
 .brand-name .ar { font-family: var(--font-ar); font-weight: 700; font-size: 1.05rem; }
 .brand-name .en { font-size: 0.68rem; letter-spacing: 0.16em; color: var(--muted); font-weight: 600; }
@@ -209,3 +209,22 @@ html[dir="rtl"] .brand-name .en { direction: ltr; }
   .btn-ghost { margin-inline-start: 0; margin-top: 12px; }
   .brand-name .en { display: none; }
 }
+
+/* WhatsApp */
+.btn-whatsapp { background: #25D366; color: #FFFFFF; margin-bottom: 24px; }
+.btn-whatsapp:hover { background: #1EBE5A; color: #FFFFFF; }
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  inset-inline-end: 24px;
+  z-index: 30;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #25D366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.whatsapp-float:hover { background: #1EBE5A; }
